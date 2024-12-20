@@ -1,1 +1,1 @@
-foo
+Kheiron Wiki
